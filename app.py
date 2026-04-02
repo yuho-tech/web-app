@@ -1,3 +1,4 @@
+#とんぺいだよ～ん
 """
 app.py — Tech0 Search v2.0（AI検索版）
 Streamlit アプリ本体。検索・クローラー・一覧の3タブ構成。
